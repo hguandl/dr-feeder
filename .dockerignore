@@ -1,0 +1,9 @@
+*
+!go.mod
+!go.sum
+!*.go
+!common
+!notifier
+!watcher
+**/*_test.go
+**/.DS_Store

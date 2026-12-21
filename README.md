@@ -40,12 +40,12 @@ As an alternative, you can also use a Docker container.
 $ docker pull hguandl/dr-feeder:latest
 ```
 
-### Startup container
+### Start the container
 
-The configuration file must be named by `config.yaml`. Suppose its **absolute** path is `/full/path/config.yaml`.
+Replace `/path/to/config.yaml` with the absolute path to your configuration file.
 
 ```bash
-$ docker run -d -v /full/path/:/go/etc/ hguandl/dr-feeder
+$ docker run -d -v "/path/to/config.yaml:/data/config.yaml:ro" hguandl/dr-feeder
 ```
 
 ## Development
