@@ -4,10 +4,13 @@ version: 1.1
 notifiers:
 ### Custom API server
 # Send an HTTP POST form to <api_url>,
-# which contains "title", "body" and "url".
+# which contains "title", "body", "url" and "picurl".
+# Optional token_env names the environment variable holding the Bearer token.
+# If configured but unset or empty, the request is skipped.
 ##
 - type: custom
   api_url: "http://localhost:8080/"
+  # token_env: "CUSTOM_API_TOKEN"
 
 ### Telegram bot
 # Authencate a telegram bot with <api_key>
